@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="myApp">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repeat student table</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+
+<body ng-controller="myCtrl">
+
+    <h2>Student Information</h2>
+
+    <table border="1" cellpadding="5">
+        <tr>
+            <th>Name</th>
+            <th>Roll</th>
+            <th>Subject</th>
+        </tr>
+
+        <tr ng-repeat="stu in students">
+            <td>{{stu.name}}</td>
+            <td>{{stu.roll}}</td>
+            <td>{{stu.subject}}</td>
+        </tr>
+    </table>
+
+    <script>
+        var app = angular.module("myApp", []);
+        app.controller("myCtrl", function ($scope) {
+            $scope.students = [
+                { name: "Shree", roll: 101, subject: "Math" },
+                { name: "Rohan", roll: 102, subject: "Science" },
+                { name: "Priya", roll: 103, subject: "English" }
+            ];
+        });
+    </script>
+
+</body>
+</html>

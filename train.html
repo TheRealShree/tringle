@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            text-align: center;
+            background-color: #f2f2f2;
+        }
+
+        #track {
+            width: 100%;
+            height: 200px;
+            border-bottom: 5px solid black;
+            position: relative;
+            margin-top: 50px;
+        }
+
+        #train {
+            width: 200px;
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin: 20px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #start{
+            background-color: green;
+            color:#f2f2f2;
+        }
+        #stop{
+            background-color: red;
+            color: #f2f2f2;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1> Train moving using event handling</h1>
+
+    <div class="track">
+        <img src="train.jpg" id="train">
+    </div>
+
+    <button id="start"> Start</button>
+    <button id="stop"> Stop</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple AJAX Example</title>
+</head>
+<body>
+
+<h2>Fetch Data</h2>
+<button onclick="loadData()">Show</button>
+
+<p id="result"></p>
+
+<script>
+function loadData() {
+
+    let x = new XMLHttpRequest();  
+
+    x.open("GET", "https://jsonplaceholder.typicode.com/users/1", true);
+
+    x.onload = function () {
+        let data = JSON.parse(x.responseText);
+        document.getElementById("result").innerHTML = data.name;
+    };
+
+    x.send();
+}
+</script>
+
+</body>
+</html>

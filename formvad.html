@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Form</title>
+    <style>
+        body{
+
+        }
+        .ho{
+            margin: 10%;
+            text-align: center;
+
+        }
+        .formd{
+            text-align: center;
+            margin-top: 2%;
+        }
+        #name{
+            border-radius: 1px;
+        }
+        #email{
+            border-radius: 1px;
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <span class="ho">
+    <h1> Fill The Form</h1>
+    </span>
+    <div class="formd">
+    <form onsubmit="return validform()">
+
+        Name:<input type="text" id="name"><br><br>
+        Email:<input type="email" id="email"><br><br>
+        <input type="submit" value="submit">
+
+    </form>
+    </div>
+    <p id="msg" style="color:red;"></p>
+    
+    
+    <script>
+
+        function validform(){
+
+            let n =  document.getElementById('name').value
+            let e =  document.getElementById('email').value
+
+            if(n == "" || e =="" ){
+
+                alert("Fill all form")
+                return false;
+
+                // document.getElementById('msg').innerHTML="Please fill all deatils"
+                // return false;
+            }
+
+            alert("Form subbmitted")
+            return true;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="myApp">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two ways binding</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+
+
+</head>
+<body ng-controller="myCtrl">
+    <h2> The two way binding</h2>
+
+    <h2> welcome</h2>
+    <h3> welcome,{{message}}</h3>
+
+    <label> Enter your name</label>
+    <input type="text" ng-model="message">
+</body>
+<script>
+    // creating bangular module
+    var app = angular.module("myApp",[]);
+    // controller inside the module
+    app.controller("myCtrl",function($scope){
+        $scope.message="Guest";
+    });
+</script>
+</html>
